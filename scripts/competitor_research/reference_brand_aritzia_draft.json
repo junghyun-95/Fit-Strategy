@@ -1,42 +1,6 @@
 [
   {
-    "id": "8e38791a2b9a",
-    "brand": "Aritzia",
-    "style": "ARO T-Shirt",
-    "gender": "women",
-    "fitRaw": "Oversized, dropped shoulders, side slits",
-    "spec": {},
-    "dataType": "ai_estimate",
-    "imagePath": null,
-    "sourceUrl": "https://www.aritzia.com/en/product/aro-t-shirt/124220.html",
-    "sourceImageUrl": null
-  },
-  {
-    "id": "0bad8871fbbb",
-    "brand": "Aritzia",
-    "style": "Pegasus T-Shirt",
-    "gender": "women",
-    "fitRaw": "Relaxed, easy shape just shy of loose; hip-length hem",
-    "spec": {},
-    "dataType": "ai_estimate",
-    "imagePath": null,
-    "sourceUrl": "https://www.aritzia.com/us/en/product/pegasus-t-shirt/106679.html",
-    "sourceImageUrl": null
-  },
-  {
-    "id": "c36a0004e5cd",
-    "brand": "Aritzia",
-    "style": "Foundation BF T-Shirt",
-    "gender": "women",
-    "fitRaw": "Oversized crewneck (Foundation Relaxed Hip), ribbed neckline",
-    "spec": {},
-    "dataType": "ai_estimate",
-    "imagePath": null,
-    "sourceUrl": "https://www.aritzia.com/us/en/product/foundation-bf-t-shirt/78441.html",
-    "sourceImageUrl": null
-  },
-  {
-    "id": "e2d4e6718163",
+    "id": "d3f4c39aa77f",
     "brand": "Aritzia",
     "style": "Key Cotton Thessa T-Shirt",
     "gender": "women",
@@ -45,6 +9,42 @@
     "dataType": "ai_estimate",
     "imagePath": null,
     "sourceUrl": "https://www.aritzia.com/en/product/key-cotton-thessa-t-shirt/130560028.html",
+    "sourceImageUrl": null
+  },
+  {
+    "id": "217964334da4",
+    "brand": "Aritzia",
+    "style": "Aro T-Shirt",
+    "gender": "women",
+    "fitRaw": "Oversized fit, dropped shoulders, side slits",
+    "spec": {},
+    "dataType": "ai_estimate",
+    "imagePath": null,
+    "sourceUrl": "https://www.aritzia.com/en/product/aro-t-shirt/124220.html",
+    "sourceImageUrl": null
+  },
+  {
+    "id": "16a6b74c3e0e",
+    "brand": "Aritzia",
+    "style": "Foundation BF T-Shirt",
+    "gender": "women",
+    "fitRaw": "Oversized, ribbed crew neckline, visible back seam",
+    "spec": {},
+    "dataType": "ai_estimate",
+    "imagePath": null,
+    "sourceUrl": "https://www.aritzia.com/us/en/product/foundation-bf-t-shirt/78441.html",
+    "sourceImageUrl": null
+  },
+  {
+    "id": "7ec45fc3d64b",
+    "brand": "Aritzia",
+    "style": "Tour T-Shirt",
+    "gender": "women",
+    "fitRaw": "Boxy silhouette, dropped shoulders",
+    "spec": {},
+    "dataType": "ai_estimate",
+    "imagePath": null,
+    "sourceUrl": "https://www.aritzia.com/en/product/tour-t-shirt/76728.html",
     "sourceImageUrl": null
   }
 ]
