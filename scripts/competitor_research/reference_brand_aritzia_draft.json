@@ -1,6 +1,6 @@
 [
   {
-    "id": "d3f4c39aa77f",
+    "id": "a4e0a5b27aa9",
     "brand": "Aritzia",
     "style": "Key Cotton Thessa T-Shirt",
     "gender": "women",
@@ -12,11 +12,11 @@
     "sourceImageUrl": null
   },
   {
-    "id": "217964334da4",
+    "id": "330d7ba9e026",
     "brand": "Aritzia",
     "style": "Aro T-Shirt",
     "gender": "women",
-    "fitRaw": "Oversized fit, dropped shoulders, side slits",
+    "fitRaw": "Oversized crewneck, dropped shoulders, side slits",
     "spec": {},
     "dataType": "ai_estimate",
     "imagePath": null,
@@ -24,27 +24,27 @@
     "sourceImageUrl": null
   },
   {
-    "id": "16a6b74c3e0e",
+    "id": "2d96ed525426",
     "brand": "Aritzia",
-    "style": "Foundation BF T-Shirt",
+    "style": "InterLock Cotton Caveat T-Shirt",
     "gender": "women",
-    "fitRaw": "Oversized, ribbed crew neckline, visible back seam",
+    "fitRaw": "Boatneck, oversized fit",
     "spec": {},
     "dataType": "ai_estimate",
     "imagePath": null,
-    "sourceUrl": "https://www.aritzia.com/us/en/product/foundation-bf-t-shirt/78441.html",
+    "sourceUrl": "https://www.aritzia.com/en/product/interlock-cotton-caveat-t-shirt/130163.html",
     "sourceImageUrl": null
   },
   {
-    "id": "7ec45fc3d64b",
+    "id": "7621faade5f1",
     "brand": "Aritzia",
-    "style": "Tour T-Shirt",
+    "style": "Brightside T-Shirt",
     "gender": "women",
-    "fitRaw": "Boxy silhouette, dropped shoulders",
+    "fitRaw": "Oversized crewneck, ribbed trim, raw-cut hem",
     "spec": {},
     "dataType": "ai_estimate",
     "imagePath": null,
-    "sourceUrl": "https://www.aritzia.com/en/product/tour-t-shirt/76728.html",
+    "sourceUrl": "https://www.aritzia.com/intl/en/product/t-shirt-brightside/125403015.html",
     "sourceImageUrl": null
   }
 ]

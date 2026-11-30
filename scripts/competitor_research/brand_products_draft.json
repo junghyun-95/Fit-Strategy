@@ -1,6 +1,6 @@
 [
   {
-    "id": "94d9b9a6d56f",
+    "id": "72fa18fb88de",
     "brand": "Alo Yoga",
     "style": "Energy Crew Shirt",
     "gender": "men",
@@ -12,7 +12,7 @@
     "sourceImageUrl": null
   },
   {
-    "id": "81e2cf214e66",
+    "id": "26808d8878dd",
     "brand": "Alo Yoga",
     "style": "Tranquility T-Shirt (Long-Sleeve)",
     "gender": "men",
@@ -24,23 +24,23 @@
     "sourceImageUrl": null
   },
   {
-    "id": "e9cfc595442e",
+    "id": "0a1a163b876a",
     "brand": "Alo Yoga",
-    "style": "Idol Long Sleeve Performance Tee",
+    "style": "Triumph Crew-Neck T-Shirt",
     "gender": "men",
-    "fitRaw": "Slim, relaxed fit long sleeve crew tee",
+    "fitRaw": "Regular fit, tri-blend jersey crew",
     "spec": {},
     "dataType": "ai_estimate",
     "imagePath": null,
-    "sourceUrl": "https://shop.equinox.com/products/alo_yoga_idol_long_sleeve_performance_tee_espresso",
+    "sourceUrl": "https://harrods.com/en-sg/p/alo-yoga-triumph-crew-neck-t-shirt-000000000007648166",
     "sourceImageUrl": null
   },
   {
-    "id": "847cc4bf7037",
+    "id": "4664846f114e",
     "brand": "Alo Yoga",
     "style": "Lithe Tee",
     "gender": "women",
-    "fitRaw": "Oversized cut, relaxed, high-low silhouette",
+    "fitRaw": "Oversized cut, relaxed, high-low silhouette with rounded drop-back hem",
     "spec": {},
     "dataType": "ai_estimate",
     "imagePath": null,
@@ -48,11 +48,11 @@
     "sourceImageUrl": null
   },
   {
-    "id": "88ec0cabc546",
+    "id": "c0b31923a687",
     "brand": "Alo Yoga",
     "style": "Echo Tee",
     "gender": "women",
-    "fitRaw": "Cropped, relaxed silhouette (muscle-tee inspired)",
+    "fitRaw": "Cropped, relaxed fit (muscle-tee inspired), curved hem",
     "spec": {},
     "dataType": "ai_estimate",
     "imagePath": null,
@@ -60,7 +60,7 @@
     "sourceImageUrl": null
   },
   {
-    "id": "def50e40c267",
+    "id": "2ee9d53c98eb",
     "brand": "Lululemon",
     "style": "Everyday Cotton-Blend Classic T-Shirt",
     "gender": "men",
@@ -72,19 +72,43 @@
     "sourceImageUrl": null
   },
   {
-    "id": "6a31eb917bd6",
+    "id": "d5a138bcb7ae",
     "brand": "Lululemon",
-    "style": "Heavyweight Cotton Jersey T-Shirt",
+    "style": "Heavyweight Cotton Oversized T-Shirt",
     "gender": "men",
-    "fitRaw": "Relaxed Fit",
+    "fitRaw": "Oversized Fit, Bum-Covering Length",
     "spec": {},
     "dataType": "ai_estimate",
     "imagePath": null,
-    "sourceUrl": "https://shop.lululemon.com/p/heavyweight-cotton-jersey-t-shirt/i5qkgxxgfp?color=33454&fp=1",
+    "sourceUrl": "https://shop.lululemon.com/p/heavyweight-cotton-oversized-t-shirt/pybs31p27g?color=31382&fp=1",
     "sourceImageUrl": null
   },
   {
-    "id": "010f683f3aea",
+    "id": "b2660985d020",
+    "brand": "Lululemon",
+    "style": "Going Steady T-Shirt",
+    "gender": "women",
+    "fitRaw": "Oversized Fit, Bum-Covering Length",
+    "spec": {},
+    "dataType": "ai_estimate",
+    "imagePath": null,
+    "sourceUrl": "https://shop.lululemon.com/p/going-steady-t-shirt/lwgia9b7pi?fp=1&color=76994",
+    "sourceImageUrl": null
+  },
+  {
+    "id": "8406ea9da35f",
+    "brand": "Lululemon",
+    "style": "All Yours Cotton T-Shirt",
+    "gender": "women",
+    "fitRaw": "Relaxed Fit, Hip Length",
+    "spec": {},
+    "dataType": "ai_estimate",
+    "imagePath": null,
+    "sourceUrl": "https://shop.lululemon.com/p/all-yours-tee/fhvowu0vfj",
+    "sourceImageUrl": null
+  },
+  {
+    "id": "12265d161078",
     "brand": "Lululemon",
     "style": "The Classic Jersey Tee",
     "gender": "women",
@@ -92,87 +116,63 @@
     "spec": {},
     "dataType": "ai_estimate",
     "imagePath": null,
-    "sourceUrl": "https://shop.lululemon.com/p/the-classic-jersey-tee/rf5usypnim?fp=1&color=76996",
+    "sourceUrl": "https://shop.lululemon.com/en-ca/p/the-classic-jersey-tee/rf5usypnim?fp=1&color=0002",
     "sourceImageUrl": null
   },
   {
-    "id": "a227be7ff49f",
-    "brand": "Lululemon",
-    "style": "Forever Favourite Tee",
-    "gender": "women",
-    "fitRaw": "Relaxed Fit, Bum-Covering Length",
-    "spec": {},
-    "dataType": "ai_estimate",
-    "imagePath": null,
-    "sourceUrl": "https://shop.lululemon.com/en-ca/p/forever-favourite-tee/g4tzotd8xm?fp=1&color=0002",
-    "sourceImageUrl": null
-  },
-  {
-    "id": "f7b04689c92b",
-    "brand": "Lululemon",
-    "style": "Going Steady Tee",
-    "gender": "women",
-    "fitRaw": "Oversized Fit, Bum-Covering Length",
-    "spec": {},
-    "dataType": "ai_estimate",
-    "imagePath": null,
-    "sourceUrl": "https://shop.lululemon.com/en-ca/p/going-steady-tee/lwgia9b7pi?color=0002&fp=1",
-    "sourceImageUrl": null
-  },
-  {
-    "id": "2cbe0ccb0609",
+    "id": "26fc24d7376b",
     "brand": "Uniqlo",
     "style": "AIRism Cotton Oversized Crew Neck T-Shirt (E465185)",
     "gender": "men",
-    "fitRaw": "Oversized, dropped shoulders; relaxed silhouette vs. regular-fit tee",
+    "fitRaw": "Oversized, relaxed silhouette for easy movement",
     "spec": {},
     "dataType": "ai_estimate",
     "imagePath": null,
-    "sourceUrl": "https://www.uniqlo.com/us/en/products/E465185-000/00",
+    "sourceUrl": "https://www.uniqlo.com/us/en/contents/feature/masterpiece/product/airism-cotton-oversized-t-shirt/",
     "sourceImageUrl": null
   },
   {
-    "id": "ccf26fdfe65e",
+    "id": "75c7444c2a4e",
     "brand": "Uniqlo",
     "style": "U Crew Neck T-Shirt (E422992)",
     "gender": "men",
-    "fitRaw": "Regular Fit",
+    "fitRaw": "Regular Fit (per Function Details page); same product code also appears elsewhere labeled 'Relaxed Fit Heavyweight T-Shirt' -- conflicting fit labels across Uniqlo pages, flagged for human review",
     "spec": {},
     "dataType": "ai_estimate",
     "imagePath": null,
-    "sourceUrl": "https://www.uniqlo.com/us/en/products/E422992-000/53",
+    "sourceUrl": "https://www.uniqlo.com/us/en/products/E422992-000/00",
     "sourceImageUrl": null
   },
   {
-    "id": "b1353d98f4e2",
+    "id": "53f13aef7568",
     "brand": "Uniqlo",
-    "style": "AIRism Relaxed T-Shirt (E474415)",
+    "style": "AIRism Cotton T-Shirt (E465755)",
     "gender": "women",
-    "fitRaw": "Relaxed cut / Oversized fit, hip-length; more room through the body than a regular-fit tee",
+    "fitRaw": "Relaxed Fit",
     "spec": {},
     "dataType": "ai_estimate",
     "imagePath": null,
-    "sourceUrl": "https://www.uniqlo.com/us/en/products/E474415-000/00",
+    "sourceUrl": "https://www.uniqlo.com/us/en/products/E465755-000/00",
     "sourceImageUrl": null
   },
   {
-    "id": "623786c2123b",
+    "id": "c487a529646c",
     "brand": "Uniqlo",
-    "style": "AIRism Cotton Relaxed Long T-shirt",
+    "style": "AIRism Cotton Striped T-Shirt (E480054)",
     "gender": "women",
-    "fitRaw": "Relaxed fit, long sleeve",
+    "fitRaw": "Relaxed Fit, side slits, asymmetric hem",
     "spec": {},
     "dataType": "ai_estimate",
     "imagePath": null,
-    "sourceUrl": "https://www.uniqlo.com/my/en/women/tops/tops-collections",
+    "sourceUrl": "https://www.uniqlo.com/us/en/products/E480054-000",
     "sourceImageUrl": null
   },
   {
-    "id": "99177907e047",
+    "id": "20fd53f80486",
     "brand": "Vuori",
     "style": "Short Sleeve Vuori Heavyweight Cotton Tee",
     "gender": "men",
-    "fitRaw": "Relaxed Fit; relaxed cut from chest through hem",
+    "fitRaw": "Relaxed Fit, classic ribbed neckline",
     "spec": {},
     "dataType": "ai_estimate",
     "imagePath": null,
@@ -180,7 +180,7 @@
     "sourceImageUrl": null
   },
   {
-    "id": "0f922a4345bb",
+    "id": "80a7fafead44",
     "brand": "Vuori",
     "style": "Short Sleeve Strato Tech Tee",
     "gender": "men",
@@ -192,7 +192,19 @@
     "sourceImageUrl": null
   },
   {
-    "id": "d2c54ee10330",
+    "id": "83a8daa21abd",
+    "brand": "Vuori",
+    "style": "Women's Energy Classic Tee",
+    "gender": "women",
+    "fitRaw": "Relaxed Fit, hits at the high hip (one retailer instead lists 'Oversized Fit; Generous Fit from Chest through Bottom with No Waist Definition' -- conflicting labels, flagged for human review)",
+    "spec": {},
+    "dataType": "ai_estimate",
+    "imagePath": null,
+    "sourceUrl": "https://vuoriclothing.com/products/womens-energy-classic-tee-white",
+    "sourceImageUrl": null
+  },
+  {
+    "id": "3c6201c7cd84",
     "brand": "Vuori",
     "style": "Women's Everyday Cotton Stretch Relaxed Tee",
     "gender": "women",
@@ -204,7 +216,7 @@
     "sourceImageUrl": null
   },
   {
-    "id": "148973f66e60",
+    "id": "81965e17f56f",
     "brand": "Vuori",
     "style": "Women's Short Sleeve Heavyweight Cotton Relaxed Tee",
     "gender": "women",
@@ -216,19 +228,7 @@
     "sourceImageUrl": null
   },
   {
-    "id": "1a91fe32faaa",
-    "brand": "Vuori",
-    "style": "Energy Classic Tee",
-    "gender": "women",
-    "fitRaw": "Relaxed-fit style",
-    "spec": {},
-    "dataType": "ai_estimate",
-    "imagePath": null,
-    "sourceUrl": "https://vuoriclothing.com/products/womens-energy-classic-tee-white",
-    "sourceImageUrl": null
-  },
-  {
-    "id": "df9b5455c047",
+    "id": "5d57660d2a92",
     "brand": "On Running",
     "style": "On Run-T (Men's)",
     "gender": "men",
@@ -240,11 +240,11 @@
     "sourceImageUrl": null
   },
   {
-    "id": "34b2eadb1927",
+    "id": "c5f715edf7b9",
     "brand": "On Running",
     "style": "On Performance-T (Men's)",
     "gender": "men",
-    "fitRaw": "Fit: Close",
+    "fitRaw": "Fit: Close (per on.com SE listing); retailer reviews instead describe slim fit through shoulders/chest with flowiness through the midsection -- fit language is inconsistent across sources",
     "spec": {},
     "dataType": "ai_estimate",
     "imagePath": null,
@@ -252,15 +252,15 @@
     "sourceImageUrl": null
   },
   {
-    "id": "2850b4e56b9e",
+    "id": "f75a10a77745",
     "brand": "On Running",
     "style": "On Run-T (Women's)",
     "gender": "women",
-    "fitRaw": "Fit Regular",
+    "fitRaw": "Regular fit, soft cotton-like feel",
     "spec": {},
     "dataType": "ai_estimate",
     "imagePath": null,
-    "sourceUrl": "https://www.on.com/en-mc/products/on-run-t-w-1wg1125/womens/white-apparel-1WG11250069",
+    "sourceUrl": "https://www.on.com/en-us/products/on-run-t-1we3039/womens/white-apparel-1WE30390069",
     "sourceImageUrl": null
   }
 ]
