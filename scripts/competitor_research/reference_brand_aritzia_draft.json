@@ -1,10 +1,10 @@
 [
   {
-    "id": "a4e0a5b27aa9",
+    "id": "2f6f8e19767a",
     "brand": "Aritzia",
     "style": "Key Cotton Thessa T-Shirt",
     "gender": "women",
-    "fitRaw": "Boxy, relaxed fit",
+    "fitRaw": "Boxy tee with a relaxed fit, 100% Pima cotton jersey",
     "spec": {},
     "dataType": "ai_estimate",
     "imagePath": null,
@@ -12,11 +12,11 @@
     "sourceImageUrl": null
   },
   {
-    "id": "330d7ba9e026",
+    "id": "dbd24b903649",
     "brand": "Aritzia",
     "style": "Aro T-Shirt",
     "gender": "women",
-    "fitRaw": "Oversized crewneck, dropped shoulders, side slits",
+    "fitRaw": "Oversized crewneck, dropped shoulders, side slits, Smooth Plush™ brushed fabric",
     "spec": {},
     "dataType": "ai_estimate",
     "imagePath": null,
@@ -24,11 +24,11 @@
     "sourceImageUrl": null
   },
   {
-    "id": "2d96ed525426",
+    "id": "d8c216bd7cf0",
     "brand": "Aritzia",
     "style": "InterLock Cotton Caveat T-Shirt",
     "gender": "women",
-    "fitRaw": "Boatneck, oversized fit",
+    "fitRaw": "Boatneck tee, oversized fit, 100% cotton",
     "spec": {},
     "dataType": "ai_estimate",
     "imagePath": null,
@@ -36,15 +36,27 @@
     "sourceImageUrl": null
   },
   {
-    "id": "7621faade5f1",
+    "id": "150ce354ad81",
     "brand": "Aritzia",
     "style": "Brightside T-Shirt",
     "gender": "women",
-    "fitRaw": "Oversized crewneck, ribbed trim, raw-cut hem",
+    "fitRaw": "Oversized, ribbed trim, raw-cut hem, heavyweight cotton jersey",
     "spec": {},
     "dataType": "ai_estimate",
     "imagePath": null,
-    "sourceUrl": "https://www.aritzia.com/intl/en/product/t-shirt-brightside/125403015.html",
+    "sourceUrl": "https://www.aritzia.com/en/product/t-shirt-brightside/125403.html",
+    "sourceImageUrl": null
+  },
+  {
+    "id": "c3b8d593a973",
+    "brand": "Aritzia",
+    "style": "SoftBound™ Position T-Shirt",
+    "gender": "women",
+    "fitRaw": "Short-sleeve scoopneck, oversized fit, brushed fabric (89% recycled polyester)",
+    "spec": {},
+    "dataType": "ai_estimate",
+    "imagePath": null,
+    "sourceUrl": "https://www.aritzia.com/en/product/t-shirt-position---softbound%E2%84%A2/133553.html",
     "sourceImageUrl": null
   }
 ]

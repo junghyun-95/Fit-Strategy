@@ -1,27 +1,31 @@
-# Vogue/Runway 트렌드 요약 — 2026-11-30
+# Vogue/Runway 트렌드 요약 — 2026-12-07
 
 > vogue.com은 이번 주도 WebFetch/WebSearch 양쪽에서 도메인 레벨로 차단된
-> 것으로 재확인되어(11주 연속 동일 패턴) 재시도하지 않고 대체 매체로
-> 진행했다. 추가로 이번 주 브랜드 공식 도메인(aloyoga.com 등) 1곳을
-> 직접 재확인한 결과 `getaddrinfo ENOTFOUND`로 세션 네트워크 egress
-> 정책 차단임이 다시 확인됐다(애플리케이션 레벨 봇 차단이 아님 — 상세는
+> 것으로 재확인됐다(12주 연속 동일 패턴). 추가로 브랜드 공식 도메인
+> (aloyoga.com) 1곳을 이번 주도 빠르게 재확인한 결과 `getaddrinfo
+> ENOTFOUND`로 세션 네트워크 egress 정책 차단임이 다시 확인됐다(상세는
 > `RESEARCH_NOTES.md` 참고). Task 1·2 전부 WebSearch로만 진행했다.
 
-이번 주 보도는 FW26 런웨이에서 슬림/테일러드 복귀가 우세하다는 흐름을
-재확인했다. [NET-A-PORTER "Art of Style"](https://www.net-a-porter.com/en-us/porter/article-c99dca08ba956cfc/fashion/art-of-style/fw26-fashion-trends)는
-바이어 임원 발언을 인용해 "슬림 테일러링과 구조화된 실루엣이 런웨이를
-지배했다"고 전했고, [W Magazine "Fall 2026 Fashion Trends"](https://wmagazine.com/fashion/fall-2026-fashion-trends)도
-생로랑·구찌·톰포드에서 여러 시즌 이어진 오버사이즈 남성복 이후 슬림한
-핏이 등장했다며 뉴욕타임스의 "오버사이즈는 끝났다"는 평가를 재인용했다.
+이번 주 보도는 "오버사이즈 피로"와 "볼륨 지속"이 공존하는 양극화 양상을
+재확인했다. [NET-A-PORTER "Art of Style" (FW26)](https://www.net-a-porter.com/en-us/porter/article-c99dca08ba956cfc/fashion/art-of-style/fw26-fashion)는
+자사 바이어 임원 발언을 인용해 "슬림 테일러링과 구조화된 실루엣이
+런웨이를 지배했다"고 전했고, 뉴욕타임스 평론가 바네사 프리드먼의
+"오버사이즈는 끝났다(oversize is over)"는 발언을 재인용하며 구찌
+데뷔 컬렉션(뎀나)의 바디라인을 드러내는 '세컨드 스킨' 실루엣을 시즌의
+상징으로 제시했다.
 
-다만 흐름이 일방적이지는 않다. [Flannels "AW26 Men's Trend Report"](https://www.flannels.com/stylenews/fashion/aw26-mens-trend-report)는
-구찌가 넓은 숄더와 플루이드한 팬츠를 활용한 릴렉스드 수트를 선보였고,
-오버사이즈·박시 블레이저가 여전히 중요한 아이템으로 남아 있다고
-짚었다. [Who What Wear](https://www.whowhatwear.com/fashion/runway/volume-trend-fall-winter-2026)는
-뉴욕 패션위크 전반에서 구조화된 슬리브 등 과장된 볼륨이 widespread로
-나타났다고 보도했다. 즉 이번 시즌은 런웨이 수트류는 슬림화되는 반면
-일상복·아우터 실루엣에서는 오버사이즈·박시 볼륨이 공존하는
-양극화 양상이다. Task 2에서 확인한 경쟁사 실제 판매 티셔츠(Alo Lithe
-Tee, Lululemon Going Steady/Heavyweight Oversized, Vuori Relaxed
-라인 전반, Aritzia Aro/Brightside)는 여전히 Oversized·Relaxed 비중이
-높아, 런웨이 테일러링 보도와 매대 사이의 시차가 이번 주도 이어진다.
+반면 [Who What Wear "Volume Trend FW26"](https://www.whowhatwear.com/fashion/runway/volume-trend-fall-winter-2026)는
+정반대 흐름을 짚었다 — 볼륨이 어깨·팔뿐 아니라 허벅지·허리처럼
+예상 밖의 부위에서 등장했고, A$AP 로키의 AWGE 컬렉션은 박시한 PVC
+셔츠를 선보였다며, 이 흐름이 극단적으로 마른 모델 위에서만 연출됐다는
+비판도 함께 전했다. 두 매체가 동일 시즌 런웨이를 보고도 "슬림 복귀"와
+"볼륨 지속"으로 엇갈리게 해석한 셈이다.
+
+Task 2에서 확인한 실제 경쟁사 판매 티셔츠는 런웨이의 슬림 복귀
+서사보다 볼륨 서사에 더 가깝다 — Lululemon Going Steady(Oversized),
+Uniqlo AIRism Cotton Oversized Crew Neck(자사 전세계 베스트셀러),
+Vuori Energy Tee/Maven Oversized Tee, Aritzia Aro/Brightside(모두
+Oversized)가 매대를 주도한다. 반면 On Running Performance-T(Close)·
+Run-T(Regular)처럼 퍼포먼스 카테고리는 슬림/레귤러를 유지해, 런웨이
+담론과 리테일 매대 사이의 시차(라이프스타일 캐주얼은 볼륨, 퍼포먼스는
+슬림 유지)가 이번 주도 뚜렷하게 나타났다.
