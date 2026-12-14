@@ -1,22 +1,22 @@
 [
   {
-    "id": "2f6f8e19767a",
+    "id": "3f3948111ae9",
     "brand": "Aritzia",
-    "style": "Key Cotton Thessa T-Shirt",
+    "style": "Brightside T-Shirt",
     "gender": "women",
-    "fitRaw": "Boxy tee with a relaxed fit, 100% Pima cotton jersey",
+    "fitRaw": "Oversized crewneck t-shirt, ribbed trim, raw-cut hem, heavyweight 100% cotton jersey",
     "spec": {},
     "dataType": "ai_estimate",
     "imagePath": null,
-    "sourceUrl": "https://www.aritzia.com/en/product/key-cotton-thessa-t-shirt/130560028.html",
+    "sourceUrl": "https://www.aritzia.com/en/product/brightside-t-shirt/125403.html",
     "sourceImageUrl": null
   },
   {
-    "id": "dbd24b903649",
+    "id": "effcc13f15c0",
     "brand": "Aritzia",
     "style": "Aro T-Shirt",
     "gender": "women",
-    "fitRaw": "Oversized crewneck, dropped shoulders, side slits, Smooth Plush™ brushed fabric",
+    "fitRaw": "Oversized crewneck t-shirt, dropped shoulders, side slits, Smooth Plush™ brushed fabric",
     "spec": {},
     "dataType": "ai_estimate",
     "imagePath": null,
@@ -24,39 +24,27 @@
     "sourceImageUrl": null
   },
   {
-    "id": "d8c216bd7cf0",
+    "id": "a54a1c736ab4",
     "brand": "Aritzia",
-    "style": "InterLock Cotton Caveat T-Shirt",
+    "style": "Key Cotton Thessa T-Shirt",
     "gender": "women",
-    "fitRaw": "Boatneck tee, oversized fit, 100% cotton",
+    "fitRaw": "Boxy tee, relaxed fit, 100% Pima cotton jersey",
     "spec": {},
     "dataType": "ai_estimate",
     "imagePath": null,
-    "sourceUrl": "https://www.aritzia.com/en/product/interlock-cotton-caveat-t-shirt/130163.html",
+    "sourceUrl": "https://www.aritzia.com/en/product/key-cotton-thessa-t-shirt/130560028.html",
     "sourceImageUrl": null
   },
   {
-    "id": "150ce354ad81",
+    "id": "cbbd502ba288",
     "brand": "Aritzia",
-    "style": "Brightside T-Shirt",
+    "style": "SoftBound Position T-Shirt",
     "gender": "women",
-    "fitRaw": "Oversized, ribbed trim, raw-cut hem, heavyweight cotton jersey",
+    "fitRaw": "Oversized fit, scoop neck, SoftBound™ brushed fabric",
     "spec": {},
     "dataType": "ai_estimate",
     "imagePath": null,
-    "sourceUrl": "https://www.aritzia.com/en/product/t-shirt-brightside/125403.html",
-    "sourceImageUrl": null
-  },
-  {
-    "id": "c3b8d593a973",
-    "brand": "Aritzia",
-    "style": "SoftBound™ Position T-Shirt",
-    "gender": "women",
-    "fitRaw": "Short-sleeve scoopneck, oversized fit, brushed fabric (89% recycled polyester)",
-    "spec": {},
-    "dataType": "ai_estimate",
-    "imagePath": null,
-    "sourceUrl": "https://www.aritzia.com/en/product/t-shirt-position---softbound%E2%84%A2/133553.html",
+    "sourceUrl": "https://www.aritzia.com/en/product/t-shirt-position---softbound™/133553.html",
     "sourceImageUrl": null
   }
 ]

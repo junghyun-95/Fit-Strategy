@@ -1,31 +1,37 @@
-# Vogue/Runway 트렌드 요약 — 2026-12-07
+# Vogue/Runway 트렌드 요약 — 2026-12-14
 
-> vogue.com은 이번 주도 WebFetch/WebSearch 양쪽에서 도메인 레벨로 차단된
-> 것으로 재확인됐다(12주 연속 동일 패턴). 추가로 브랜드 공식 도메인
-> (aloyoga.com) 1곳을 이번 주도 빠르게 재확인한 결과 `getaddrinfo
-> ENOTFOUND`로 세션 네트워크 egress 정책 차단임이 다시 확인됐다(상세는
-> `RESEARCH_NOTES.md` 참고). Task 1·2 전부 WebSearch로만 진행했다.
+> vogue.com은 이번 주도 WebFetch에서 도메인 레벨로 차단됐다(13주 연속
+> 동일 패턴). 이번 주는 추가로 `aloyoga.com`, `lululemon.co.kr`,
+> `uniqlo.com`, `vuoriclothing.com`, `on.com`, `aritzia.com`,
+> `whowhatwear.com`, `marieclaire.com` 등 테스트한 외부 도메인 전부가
+> 동일하게 `getaddrinfo ENOTFOUND`로 실패해, 특정 사이트의 봇 차단이
+> 아니라 이 세션의 네트워크 egress 정책상 차단임이 다시 확인됐다.
+> DNS 단계 실패이므로 헤드리스 브라우저(Playwright)로도 우회되지
+> 않을 것으로 판단해 설치를 시도하지 않았다. Task 1·2 전부 WebSearch
+> 결과만으로 진행했다(상세는 `RESEARCH_NOTES.md` 참고).
 
-이번 주 보도는 "오버사이즈 피로"와 "볼륨 지속"이 공존하는 양극화 양상을
-재확인했다. [NET-A-PORTER "Art of Style" (FW26)](https://www.net-a-porter.com/en-us/porter/article-c99dca08ba956cfc/fashion/art-of-style/fw26-fashion)는
-자사 바이어 임원 발언을 인용해 "슬림 테일러링과 구조화된 실루엣이
-런웨이를 지배했다"고 전했고, 뉴욕타임스 평론가 바네사 프리드먼의
-"오버사이즈는 끝났다(oversize is over)"는 발언을 재인용하며 구찌
-데뷔 컬렉션(뎀나)의 바디라인을 드러내는 '세컨드 스킨' 실루엣을 시즌의
-상징으로 제시했다.
-
-반면 [Who What Wear "Volume Trend FW26"](https://www.whowhatwear.com/fashion/runway/volume-trend-fall-winter-2026)는
-정반대 흐름을 짚었다 — 볼륨이 어깨·팔뿐 아니라 허벅지·허리처럼
-예상 밖의 부위에서 등장했고, A$AP 로키의 AWGE 컬렉션은 박시한 PVC
-셔츠를 선보였다며, 이 흐름이 극단적으로 마른 모델 위에서만 연출됐다는
-비판도 함께 전했다. 두 매체가 동일 시즌 런웨이를 보고도 "슬림 복귀"와
-"볼륨 지속"으로 엇갈리게 해석한 셈이다.
+이번 주 보도는 FW26 시즌 총평이 마무리되며 "슬림 복귀" 쪽으로
+무게중심이 좁혀지는 모습이다. [NET-A-PORTER "Art of Style" (FW26)](https://www.net-a-porter.com/en-us/porter/article-c99dca08ba956cfc/fashion/art-of-style/fw26-fashion)는
+자사 바이잉·머천다이징 총괄 샤트랑의 발언을 인용해 "슬림 테일러링과
+구조화된 실루엣이 런웨이를 지배했다"고 전했고, 뉴욕타임스 평론가의
+"오버사이즈는 끝났다"는 발언을 재인용했다. [Nylon의 FW26 패션먼트 리뷰(Kevin LeBlanc, "Dress Smarter, Not Harder")](https://nylon.com/fashion/fall-winter-2026-fashion-month-runway-trend-slim-silhouette)도
+이번 시즌 가장 강력했던 쇼들은 모두 실루엣을 줄인 쇼였다며 Marni의
+슬림 워크웨어, Gucci의 '세컨드 스킨' 실루엣을 근거로 들었다.
+[Wallpaper의 파리 AW26 리뷰](https://www.wallpaper.com/fashion-beauty/paris-fashion-week-aw-2026-review-standout-shows)는
+생로랑이 어깨를 경사지게 하고 허리를 (구속감 없이) 좁혔다고 구체적으로
+묘사해 같은 결을 뒷받침한다. 반면 [Hypebeast "RIP Quiet Luxury"](https://hypebeast.com/2026/3/rip-quiet-luxury-fw26-runway-fall-2026-trends)는
+이번 시즌이 "과시"쪽으로 기울며 보일러수트·점프수트가 공유 실루엣으로
+떠올랐다고 짚어, 슬림 서사와 별개로 구조화된 볼륨(점프수트류)이
+공존한다고 전했다.
 
 Task 2에서 확인한 실제 경쟁사 판매 티셔츠는 런웨이의 슬림 복귀
-서사보다 볼륨 서사에 더 가깝다 — Lululemon Going Steady(Oversized),
-Uniqlo AIRism Cotton Oversized Crew Neck(자사 전세계 베스트셀러),
-Vuori Energy Tee/Maven Oversized Tee, Aritzia Aro/Brightside(모두
-Oversized)가 매대를 주도한다. 반면 On Running Performance-T(Close)·
-Run-T(Regular)처럼 퍼포먼스 카테고리는 슬림/레귤러를 유지해, 런웨이
-담론과 리테일 매대 사이의 시차(라이프스타일 캐주얼은 볼륨, 퍼포먼스는
-슬림 유지)가 이번 주도 뚜렷하게 나타났다.
+서사보다는 여전히 볼륨 쪽에 가깝다 — Lululemon Going Steady/
+Heavyweight Cotton(Oversized), Uniqlo AIRism Cotton Oversized Crew
+Neck(자사 베스트셀러), Vuori Maven Oversized Tee, Aritzia Brightside/
+Aro/SoftBound Position(모두 Oversized)이 매대를 주도한다. 반면 On
+Running Performance-T(남/여 모두 Fit: Close)처럼 퍼포먼스 카테고리는
+슬림/타이트를 유지하고, Alo Yoga·Lululemon Classic Jersey Tee처럼
+베이식 라인은 Slim/Classic/Regular로 갈려 브랜드·카테고리별 분기가
+뚜렷하다. 런웨이 담론(슬림 복귀)과 캐주얼 리테일 매대(볼륨 지속)
+사이의 시차가 이번 주도 유지된다. 숫자(cm) 추정 없음, 모두 매체·
+디자이너 인용에 근거.
